@@ -1,0 +1,11 @@
+{
+  "schema": "commons-numeric-dataset/v1",
+  "dataset_id": "demo-latency/v1",
+  "field": "latency",
+  "unit": "ms",
+  "observations": [
+    {"id": "sample-1", "latency": 12},
+    {"id": "sample-2", "latency": 15},
+    {"id": "sample-3", "latency": 21}
+  ]
+}

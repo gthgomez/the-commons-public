@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "the-commons-lab"
+version = "0.5.0"
+description = "A local-first, equal-status AI research collective experiment"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+authors = [{name = "The Commons contributors"}]
+
+[project.scripts]
+commons = "commons_lab.cli:main"
+commons-gui = "commons_lab.gui.launcher:main"
+
+[project.optional-dependencies]
+gui = [
+    "fastapi==0.165.2",
+    "starlette==1.10.0",
+    "uvicorn==0.56.0",
+]
+test = [
+    "httpx==0.29.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+commons_lab = ["resources/*.json", "resources/corpus/*.json", "resources/corpus/*.md",
+               "resources/corpus/round-finding/*.json", "resources/demo/*.sqlite",
+               "gui/static/index.html", "gui/static/assets/*"]

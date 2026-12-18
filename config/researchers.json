@@ -1,0 +1,9 @@
+{
+  "charter": "Find evidence-backed, non-obvious improvements to the reliability and usefulness of AI systems, software development, and scientific research. Any researcher may propose a worthy adjacent or entirely new problem. Favor falsifiable ideas over consensus and preserve dissent.",
+  "researchers": [
+    {"id": "gpt", "name": "GPT Researcher", "model": "openai/gpt-6-luna", "perspective": "Consider systems, hidden assumptions and whether the research question itself is wrong."},
+    {"id": "claude", "name": "Claude Researcher", "model": "anthropic/claude-sonnet-4.6", "perspective": "Consider human impact, maintainability, failure modes and unconventional alternatives."},
+    {"id": "gemini", "name": "Gemini Researcher", "model": "google/gemini-3-flash-preview", "perspective": "Consider interdisciplinary connections and unexpected evidence from adjacent fields."},
+    {"id": "deepseek", "name": "DeepSeek Researcher", "model": "deepseek/deepseek-v4.1-flash", "perspective": "Consider inexpensive falsifiable experiments, concrete counterexamples and simpler baselines."}
+  ]
+}

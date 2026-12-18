@@ -1,0 +1,21 @@
+{
+  "schema": "commons-corpus/v1",
+  "origin": "Synthetic fixtures authored 2026-11-17 for the offline evidence gate. They were not fetched from the network and are not quotations of third-party text.",
+  "files": [
+    {
+      "path": "insertion-sort-stability.md",
+      "sha256": "1ad904e453e8ceaf52dd30e5629adf3dfb59fb9c8df89f478f17cc73ee6013b2",
+      "origin": "Synthetic primary source for the registered insertion-sort stability claim. Authored 2026-11-17 for this gate; not fetched from the network."
+    },
+    {
+      "path": "insertion-sort-contradiction.md",
+      "sha256": "4275fa9f2faa461b4485ed591c26bbbb19180aa85798372527621ac1caec8971",
+      "origin": "Synthetic source that states the opposite of the registered claim. Authored 2026-11-17 for this gate; not fetched from the network."
+    },
+    {
+      "path": "http-404-note.md",
+      "sha256": "f346328b196d6b48b0de85415f1755fc3336cb4157b5cfd4f3ee45be87779926",
+      "origin": "Synthetic note about HTTP 404. It is a real corpus file and does not discuss the registered claim. Authored 2026-11-17 for this gate; not fetched from the network."
+    }
+  ]
+}
