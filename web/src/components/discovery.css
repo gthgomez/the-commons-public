@@ -1,0 +1,12 @@
+.discovery {overflow-wrap:anywhere;min-width:0}
+.discovery summary {cursor:pointer;font-weight:600;padding-block:.65rem}
+.source-desk, .source-desk fieldset, .source-desk article, .source-desk section {display:grid;gap:.85rem;min-width:0;grid-template-columns:minmax(0,1fr)}
+.source-desk {padding-top:.65rem}
+.source-desk fieldset,.source-desk article {border:1px solid #bacbc7;border-radius:14px;padding:clamp(.75rem,2vw,1.3rem);margin:0}
+.source-desk legend {font-weight:600;padding-inline:.25rem}
+.source-desk :is(input,select,.button,pre){max-width:100%;min-width:0;white-space:normal}
+.source-desk pre {white-space:pre-wrap;overflow-wrap:anywhere}
+.source-desk p {margin:0;font-size:.94rem}
+.source-citation {display:grid;min-width:0;gap:.25rem}
+.source-citation span {font-size:.89rem}
+.source-desk .check input {flex-shrink:0}

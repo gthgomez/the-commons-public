@@ -1,0 +1,9 @@
+corpus/** -text
+src/commons_lab/resources/corpus/** -text
+experiments/registry/** -text
+experiments/exp005/** -text
+experiments/live_study_2026_12/preregistration.md -text
+experiments/live_study_2026_12/reanalysis_preregistration.md -text
+experiments/live_study_2026_12/out/** -text
+experiments/live_study_2026_12/out-reanalysis/** -text
+src/commons_lab/gui/static/** -text

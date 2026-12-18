@@ -1,0 +1,11 @@
+{
+  "schema": "commons-corpus/v1",
+  "origin": "Synthetic observations authored for one reproducible offline demo finding; not fetched from the network.",
+  "files": [
+    {
+      "path": "latency-observations.json",
+      "sha256": "4359f17a620e5c1880ed9d5d8dfa3b113fdde1273eb4dd3ca32d5451c3f6a89f",
+      "origin": "Synthetic latency values in milliseconds for the deterministic demo finding; not an external measurement."
+    }
+  ]
+}
